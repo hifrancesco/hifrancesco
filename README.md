@@ -1,4 +1,4 @@
-My name is Franky and today is Wednesday, 9 December at 20:17 GMT. 
+My name is Franky and today is Thursday, 10 December at 22:12 GMT. 
 
 I work at KPMG. I work as a DevOps Engineer in the engineering team.
 
